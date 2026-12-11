@@ -2,7 +2,7 @@ name: Refresh prerendered notes
 
 on:
   schedule:
-    - cron: '0 6 * * *'   # daily, picks up new Medium articles
+    - cron: '0 6 * * 1'   # weekly (Mondays), picks up new Medium articles
   workflow_dispatch:
 
 permissions:
