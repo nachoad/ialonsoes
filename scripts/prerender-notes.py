@@ -6,7 +6,7 @@ search and AI crawlers don't execute. This renders the page in headless Chrome a
 writes the result between the prerender markers, so the content is in the raw HTML.
 The page's own JS replaces it at load, so the visible behaviour doesn't change.
 
-It runs daily from .github/workflows/prerender-notes.yml; to run it by hand:
+It runs weekly (Mondays) from .github/workflows/prerender-notes.yml; to run it by hand:
   python3 scripts/prerender-notes.py
 """
 import html, json, os, re, shutil, subprocess, sys, time, urllib.request
