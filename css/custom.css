@@ -192,6 +192,7 @@ section[id] { scroll-margin-top: 90px; }
 .nav-link {
   font-size: .85rem;
   color: rgba(var(--ink-rgb), .45) !important;
+  white-space: nowrap;   /* icon and label never split into two lines */
   transition: color .2s;
 }
 .nav-link:hover,
@@ -624,6 +625,12 @@ a.hl-project:hover { text-decoration: underline; text-underline-offset: 3px; }
 [data-bs-theme="light"] .callout-cta { background: #fdf4c9; }
 
 .nav-link .nav-icon { margin-right: .25rem; font-size: .85em; }
+
+/* Foldables open (Galaxy Z Fold, iPhone Duo/Fold landscape) and tablets: the full menu
+   only fits in the 720px container without icons */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .nav-link .nav-icon { display: none; }
+}
 
 /* Mobile menu: larger touch targets */
 @media (max-width: 767.98px) {
